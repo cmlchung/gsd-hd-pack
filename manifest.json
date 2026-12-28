@@ -1,0 +1,19 @@
+{
+  "version": "0.1.0",
+  "name": "GSD HD Texture Pack",
+  "games": ["gundzaft2", "gundzaft2p", "gundzaft2pf"],
+  "coverage": [
+    "Armory One / City (14 HD textures + 9 _nrm material maps)",
+    "Off the Coast of Orb (4 HD textures + 1 _nrm material map)",
+    "Indian Ocean Frontline Base (7 HD textures + 4 _nrm material maps)",
+    "Gulnahan Desert Canyon (11 HD textures + 7 _nrm material maps)",
+    "Dardanelles Strait (9 HD textures + 3 _nrm material maps)",
+    "Off Crete (8 HD textures + 5 _nrm material maps)",
+    "Berlin (10 HD textures + 6 _nrm material maps)",
+    "Eastern Europe Snowfield (9 HD textures + 6 _nrm material maps)",
+    "Heaven's Base (7 HD textures + 5 _nrm material maps)",
+    "Orb National Defense HQ (10 HD textures + 5 _nrm material maps)",
+    "Inside Requiem (10 HD textures + 7 _nrm material maps)"
+  ],
+  "notes": "Initial v0.1.0 stages-only release covering all 11 VS stages (157 textures: 99 HD stage albedos + 58 companion _nrm material maps) using Play!'s canonical GPU pixel-content hashes."
+}

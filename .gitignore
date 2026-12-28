@@ -1,0 +1,7 @@
+dist/
+textures/
+tools/weights/
+__pycache__/
+*.pyc
+*.zip
+*.tmp
